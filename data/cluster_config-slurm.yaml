@@ -1,0 +1,8 @@
+__default__:
+   job-name: DEF
+   time: "00:10:00"
+   ntasks: 1
+   cpus-per-task: 1
+   mem: 16G
+   output: $(pwd)/log/cluster-logs/slurm-%j.out
+   error: $(pwd)/log/cluster-logs/slurm-%j.err
